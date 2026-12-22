@@ -15,6 +15,13 @@ Sales managers and executives need Tableau dashboards to analyse sales performan
 2. **Weekly Profit Analysis:** The sales manager can identify all weeks with profits above and below the weekly average within 1 minute.
 3. **Year-over-Year Performance:** The sales manager can determine whether sales, profits, and quantities have increased or decreased compared to the previous year within 1 minute.
 
+## Project Tracking (Jira)
+I turned the 5 business requirements into user stories in Jira, each with testable acceptance criteria and a priority, grouped under one epic (Sales Performance Dashboard) on a Kanban board. Each story moves from To Do → In Progress → Done as that part of the dashboard is built.
+
+**Board at project start:**
+
+![Jira Kanban board at project start](jira-board-start.png)
+
 ## Project Status
 In progress: dashboard build, findings and recommendations coming next.
 
